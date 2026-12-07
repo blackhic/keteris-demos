@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maquette — Tableau de bord d'impact (proposition pour CARE Maroc, données fictives)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1B2430;background:#F4F5F7}
+a{color:#9A3412}a:hover{color:#7C2D12}
+table{border-collapse:collapse;width:100%}
+th{font-size:12px;font-weight:600;color:#4B5563;text-align:left;padding:10px 12px;border-bottom:1px solid #E5E7EB}
+td{font-size:14px;padding:12px;border-bottom:1px solid #EEF0F3;vertical-align:middle}
+.bar{height:8px;border-radius:4px;background:#E5E7EB;overflow:hidden}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#D1D5DB;text-decoration:none;font-size:14px}
+.nav:hover{color:#FFFFFF;background:#263241}
+</style>
+</head>
+<body>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh">
+<nav style="flex: 1 1 220px; max-width: 100%; background: #1B2430; padding: 24px 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 18px; font-weight: 700; color: #FFFFFF; padding: 0 12px 4px">CARE Maroc</div>
+<div style="font-size: 12px; color: #9CA3AF; padding: 0 12px 20px">Suivi-évaluation</div>
+<a class="nav" href="#top" style="background: #C2410C; color: #FFFFFF; font-weight: 600">Tableau de bord</a>
+<a class="nav" href="#projets">Projets</a>
+<a class="nav" href="#regions">Bénéficiaires</a>
+<a class="nav" href="#saisie">Saisie terrain</a>
+<a class="nav" href="#rapports">Rapports bailleurs</a>
+</nav>
+<main id="top" style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div>
+<h1 style="margin: 0; font-size: 26px; font-weight: 700">Tableau de bord d'impact</h1>
+<p style="margin: 6px 0 0; font-size: 14px; color: #4B5563">Année 2026 · tous les projets · mis à jour aujourd'hui à 09:12</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="font-size: 12px; font-weight: 600; color: #92400E; background: #FEF3C7; padding: 6px 10px; border-radius: 6px">Maquette · données fictives</span>
+<button style="min-height: 44px; padding: 0 14px; border: 1px solid #D1D5DB; border-radius: 8px; background: #FFFFFF; font: inherit; font-size: 14px; color: #1B2430">Projet : tous</button>
+<button style="min-height: 44px; padding: 0 14px; border: 1px solid #D1D5DB; border-radius: 8px; background: #FFFFFF; font: inherit; font-size: 14px; color: #1B2430">Région : toutes</button>
+<button style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #C2410C; font: inherit; font-size: 14px; font-weight: 600; color: #FFFFFF">Exporter</button>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 18px 20px">
+<div style="font-size: 13px; color: #4B5563">Bénéficiaires uniques</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 6px">18 420</div>
+<div style="font-size: 13px; color: #166534; margin-top: 4px">+12 % par rapport à 2025</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 18px 20px">
+<div style="font-size: 13px; color: #4B5563">Dont femmes</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 6px">64 %</div>
+<div style="font-size: 13px; color: #4B5563; margin-top: 4px">11 790 personnes</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 18px 20px">
+<div style="font-size: 13px; color: #4B5563">Projets actifs</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 6px">9</div>
+<div style="font-size: 13px; color: #4B5563; margin-top: 4px">dans 6 régions</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 18px 20px">
+<div style="font-size: 13px; color: #4B5563">Indicateurs dans les temps</div>
+<div style="font-size: 30px; font-weight: 700; margin-top: 6px">31 / 38</div>
+<div style="font-size: 13px; color: #9A3412; margin-top: 4px">7 en retard</div>
+</div>
+</div>
+
+<section id="projets" style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: baseline; margin-bottom: 8px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 600">Indicateurs par projet : prévu et réalisé</h2>
+<span style="font-size: 13px; color: #4B5563">Cible de fin de projet</span>
+</div>
+<div style="overflow-x: auto">
+<table style="min-width: 720px">
+<thead><tr><th>Projet</th><th>Indicateur</th><th>Bailleur</th><th style="width: 220px">Avancement</th><th>Réalisé / cible</th><th>État</th></tr></thead>
+<tbody>
+<tr><td style="font-weight: 600">Éducation préscolaire</td><td>Enfants de 3 à 6 ans inscrits</td><td>Bailleur A</td><td><div class="bar"><div style="width: 82%; height: 100%; background: #1D4ED8"></div></div></td><td>4 100 / 5 000</td><td><span style="font-size: 12px; font-weight: 600; color: #166534; background: #DCFCE7; padding: 4px 8px; border-radius: 6px">Dans les temps</span></td></tr>
+<tr><td style="font-weight: 600">Autonomisation des femmes</td><td>Femmes formées à la gestion</td><td>Bailleur B</td><td><div class="bar"><div style="width: 60%; height: 100%; background: #1D4ED8"></div></div></td><td>1 200 / 2 000</td><td><span style="font-size: 12px; font-weight: 600; color: #166534; background: #DCFCE7; padding: 4px 8px; border-radius: 6px">Dans les temps</span></td></tr>
+<tr><td style="font-weight: 600">Épargne villageoise</td><td>Groupes d'épargne actifs</td><td>Bailleur B</td><td><div class="bar"><div style="width: 91%; height: 100%; background: #1D4ED8"></div></div></td><td>182 / 200</td><td><span style="font-size: 12px; font-weight: 600; color: #166534; background: #DCFCE7; padding: 4px 8px; border-radius: 6px">Dans les temps</span></td></tr>
+<tr><td style="font-weight: 600">Emploi des jeunes</td><td>Jeunes ayant lancé une activité</td><td>Bailleur C</td><td><div class="bar"><div style="width: 34%; height: 100%; background: #C2410C"></div></div></td><td>170 / 500</td><td><span style="font-size: 12px; font-weight: 600; color: #9A3412; background: #FFEDD5; padding: 4px 8px; border-radius: 6px">En retard</span></td></tr>
+<tr><td style="font-weight: 600">Environnement et climat</td><td>Coopératives accompagnées</td><td>Bailleur A</td><td><div class="bar"><div style="width: 45%; height: 100%; background: #C2410C"></div></div></td><td>18 / 40</td><td><span style="font-size: 12px; font-weight: 600; color: #9A3412; background: #FFEDD5; padding: 4px 8px; border-radius: 6px">En retard</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<section id="regions" style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 600">Bénéficiaires par région</h2>
+<div><div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px"><span>Marrakech-Safi</span><span style="font-weight: 600">6 240</span></div><div class="bar"><div style="width: 100%; height: 100%; background: #1D4ED8"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px"><span>Béni Mellal-Khénifra</span><span style="font-weight: 600">4 310</span></div><div class="bar"><div style="width: 69%; height: 100%; background: #1D4ED8"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px"><span>Casablanca-Settat</span><span style="font-weight: 600">3 580</span></div><div class="bar"><div style="width: 57%; height: 100%; background: #1D4ED8"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px"><span>Souss-Massa</span><span style="font-weight: 600">2 150</span></div><div class="bar"><div style="width: 34%; height: 100%; background: #1D4ED8"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px"><span>Drâa-Tafilalet</span><span style="font-weight: 600">1 420</span></div><div class="bar"><div style="width: 23%; height: 100%; background: #1D4ED8"></div></div></div>
+<div><div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px"><span>Oriental</span><span style="font-weight: 600">720</span></div><div class="bar"><div style="width: 12%; height: 100%; background: #1D4ED8"></div></div></div>
+</section>
+
+<section style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 600">Alertes</h2>
+<div style="border: 1px solid #FED7AA; background: #FFF7ED; border-radius: 8px; padding: 12px 14px">
+<div style="font-size: 14px; font-weight: 600">Emploi des jeunes : 34 % à 8 mois de la fin</div>
+<div style="font-size: 13px; color: #4B5563; margin-top: 4px">Rythme actuel insuffisant pour atteindre la cible.</div>
+</div>
+<div style="border: 1px solid #FED7AA; background: #FFF7ED; border-radius: 8px; padding: 12px 14px">
+<div style="font-size: 14px; font-weight: 600">Rapport Bailleur C dû dans 12 jours</div>
+<div style="font-size: 13px; color: #4B5563; margin-top: 4px">3 indicateurs sans données depuis octobre.</div>
+</div>
+<div id="saisie" style="border: 1px solid #E5E7EB; border-radius: 8px; padding: 12px 14px">
+<div style="font-size: 14px; font-weight: 600">Saisie terrain : 14 fiches en attente de validation</div>
+<div style="font-size: 13px; color: #4B5563; margin-top: 4px">Envoyées par 5 animateurs cette semaine.</div>
+</div>
+</section>
+
+<section id="rapports" style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 600">Rapport bailleur en un clic</h2>
+<p style="margin: 0; font-size: 14px; color: #4B5563">Les indicateurs du cadre logique sont repris au format du bailleur.</p>
+<label for="bailleur" style="font-size: 13px; font-weight: 600">Bailleur</label>
+<select id="bailleur" style="min-height: 44px; padding: 0 12px; border: 1px solid #D1D5DB; border-radius: 8px; background: #FFFFFF; font: inherit; font-size: 14px; color: #1B2430"><option>Bailleur A</option><option>Bailleur B</option><option>Bailleur C</option></select>
+<label for="periode" style="font-size: 13px; font-weight: 600">Période</label>
+<select id="periode" style="min-height: 44px; padding: 0 12px; border: 1px solid #D1D5DB; border-radius: 8px; background: #FFFFFF; font: inherit; font-size: 14px; color: #1B2430"><option>2e semestre 2026</option><option>1er semestre 2026</option><option>Année 2026</option></select>
+<button style="min-height: 44px; margin-top: 4px; border: 0; border-radius: 8px; background: #1B2430; font: inherit; font-size: 14px; font-weight: 600; color: #FFFFFF">Générer le rapport</button>
+</section>
+</div>
+</main>
+</div>
+</body>
+</html>
